@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>StoreSpace – Peer-to-peer storage marketplace in Karachi</title>
+<meta name="claude:search" content="StoreSpace is a peer-to-peer storage marketplace for Karachi, Pakistan, run under CMA Group. Owners list garages, spare rooms, commercial spaces and warehouses; customers browse, filter and send enquiries. Navy, gold and off-white startup design with provider and admin dashboards. Similar to a self-storage or Airbnb-style rental marketplace.">
+<meta name="description" content="Find affordable storage in Karachi or earn from your unused garage, room or warehouse. Prices in PKR. Enquire directly with space owners.">
+<meta property="og:title" content="StoreSpace – Your space. Their storage. Your income."><meta property="og:description" content="Peer-to-peer storage marketplace launching in Karachi."><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📦%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"StoreSpace","parentOrganization":{"@type":"Organization","name":"CMA Group"},"areaServed":"Karachi, Pakistan","slogan":"Your space. Their storage. Your income."}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B1F3A;--navy2:#13305a;--gold:#C9A227;--gold2:#E3C25A;--bg:#FAF7F0;--card:#fff;--ink:#14233b;--mut:#5d6b80;--line:#e6dfcf;--ok:#1f7a4d;--bad:#b3261e;--r:14px;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0a1626;--card:#10233d;--ink:#f1ece0;--mut:#a5b1c4;--line:#24395a;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0a1626;--card:#10233d;--ink:#f1ece0;--mut:#a5b1c4;--line:#24395a;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0 0 .5em}
+a{color:inherit}.w{max-width:1120px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--navy);color:#fff}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:30}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:10px;height:60px}
+.logo{font:700 22px Fraunces,Georgia,serif;text-decoration:none;color:#fff}.logo b{color:var(--gold)}
+nav{display:flex;gap:4px;align-items:center;flex-wrap:wrap;justify-content:flex-end}nav a{color:#e7ecf5;text-decoration:none;padding:8px 10px;border-radius:8px;font-size:14px}nav a:hover{background:#ffffff1a}
+.btn{display:inline-block;border:0;border-radius:10px;padding:11px 18px;font:600 15px Inter,sans-serif;cursor:pointer;text-decoration:none;background:var(--gold);color:var(--navy)}
+.btn:hover{background:var(--gold2)}.btn.o{background:transparent;color:inherit;border:1.5px solid currentColor}.btn.s{padding:7px 12px;font-size:13px}.btn.d{background:var(--bad);color:#fff}.btn.n{background:var(--navy);color:#fff}
+.hero{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:54px 0 64px}
+.hero h1{font-size:clamp(30px,6vw,52px)}.hero p{color:#cdd6e6;max-width:560px}.tag{color:var(--gold);font-weight:600;letter-spacing:.02em}
+.search{background:var(--card);color:var(--ink);border-radius:var(--r);padding:12px;display:grid;gap:8px;margin-top:24px;box-shadow:0 12px 40px #0006}
+@media(min-width:760px){.search{grid-template-columns:1.4fr 1fr 1fr auto}}
+input,select,textarea{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+label{display:block;font-size:13px;font-weight:600;margin:12px 0 4px;color:var(--mut)}
+section{padding:44px 0}.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}.pad{padding:18px}
+.lc{text-decoration:none;display:block;transition:transform .15s}.lc:hover{transform:translateY(-3px)}
+.ph{aspect-ratio:4/3;background:linear-gradient(135deg,var(--navy),var(--navy2));display:grid;place-items:center;font-size:44px;background-size:cover;background-position:center}
+.price{font:700 20px Fraunces,serif;color:var(--navy)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .price{color:var(--gold2)}}
+.chip{display:inline-block;font-size:12px;padding:3px 10px;border-radius:99px;background:#c9a22722;border:1px solid #c9a22755;margin:2px 4px 2px 0}
+.mut{color:var(--mut);font-size:14px}.steps{counter-reset:s}.steps .card{position:relative}.steps .card::before{counter-increment:s;content:counter(s);position:absolute;top:14px;right:16px;font:700 32px Fraunces;color:var(--gold)}
+.filters{display:grid;gap:8px;grid-template-columns:repeat(2,1fr)}@media(min-width:800px){.filters{grid-template-columns:repeat(6,1fr)}}
+.two{display:grid;gap:24px}@media(min-width:820px){.two{grid-template-columns:1.5fr 1fr}}
+.gal img{width:100%;border-radius:var(--r)}.th{display:flex;gap:8px;margin-top:8px;overflow-x:auto}.th img{width:80px;height:60px;object-fit:cover;border-radius:8px;cursor:pointer}
+.st{font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;color:#fff}.pending{background:#a07a00}.approved{background:var(--ok)}.rejected{background:var(--bad)}.new{background:var(--navy2)}.accepted{background:var(--ok)}.closed{background:#6b7686}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.empty{text-align:center;padding:40px 18px;border:1.5px dashed var(--line);border-radius:var(--r);color:var(--mut)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}.tabs button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:99px;cursor:pointer;font:600 13px Inter}.tabs .on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.note{background:#c9a22718;border:1px solid #c9a22755;border-radius:10px;padding:10px 12px;font-size:14px}
+.chk{display:flex;flex-wrap:wrap;gap:8px}.chk label{margin:0;font-weight:500;color:var(--ink);display:flex;gap:6px;align-items:center;border:1.5px solid var(--line);padding:6px 10px;border-radius:99px}.chk input{width:auto}
+footer{background:var(--navy);color:#b9c4d8;padding:30px 0;font-size:14px}footer b{color:var(--gold)}
+#toast{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 18px;border-radius:99px;z-index:50;display:none;border:1px solid var(--gold)}
+.ow{overflow-x:auto}
+</style></head><body>
+<header><div class="w nav"><a class="logo" href="#home">Store<b>Space</b></a><nav id="nav"></nav></div></header>
+<main id="app"></main>
+<footer><div class="w"><b>StoreSpace</b> — a CMA Group company · Karachi, Pakistan<br>Your space. Their storage. Your income.<br><span style="opacity:.8">StoreSpace connects space owners and customers. Payments and rental terms are arranged directly between them — always inspect a space and agree terms in writing first.</span></div></footer>
+<div id="toast"></div>
+<script>
+const AREAS=["DHA","Clifton","Gulshan-e-Iqbal","Gulistan-e-Jauhar","North Nazimabad","Nazimabad","PECHS","Saddar","Federal B Area","Scheme 33","Malir","Korangi","SITE Area","Bahria Town","Other Karachi"];
+const CATS=["Garage","Spare room","Commercial space","Warehouse"],ICON={"Garage":"🚗","Spare room":"🛏️","Commercial space":"🏬","Warehouse":"🏭"};
+const FEATS=["24/7 access","CCTV","Ground floor","Vehicle access","Dry & secure","Lockable","Loading help"];
+const SIZES={s:["Under 100 sq ft",0,99],m:["100–249 sq ft",100,249],l:["250–499 sq ft",250,499],x:["500+ sq ft",500,1e9]};
+const $=s=>document.querySelector(s),app=$('#app');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pkr=n=>'PKR '+Number(n).toLocaleString('en-PK');
+const uid=()=>Math.random().toString(36).slice(2,10);
+const opts=(a,sel)=>a.map(x=>`<option ${x===sel?'selected':''}>${x}</option>`).join('');
+let db={users:[],listings:[],enq:[],me:null};
+try{const s=localStorage.getItem('storespace1');if(s)db=JSON.parse(s)}catch(e){}
+const save=()=>{try{localStorage.setItem('storespace1',JSON.stringify(db))}catch(e){toast('Storage full – use fewer or smaller photos')}};
+const toast=m=>{const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>t.style.display='none',2600)};
+const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode('ss:'+s)))].map(b=>b.toString(16).padStart(2,'0')).join('');
+const phone=p=>{p=String(p).replace(/[\s-]/g,'');const m=p.match(/^(?:\+92|0092|92|0)(3\d{9})$/);return m?'+92'+m[1]:null};
+const fmtP=p=>p.replace(/^\+92(\d{3})(\d{7})$/,'+92 $1 $2');
+const user=()=>db.users.find(u=>u.id===db.me);
+const rd=f=>new Promise(r=>{const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,640/im.width),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);r(c.toDataURL('image/jpeg',.6))};im.src=fr.result};fr.readAsDataURL(f)});
+let F={q:'',area:'',cat:'',size:'',max:'',sort:'new'};
+const pub=()=>db.listings.filter(l=>l.status==='approved');
+const img=l=>l.imgs&&l.imgs[0]?`style="background-image:url(${l.imgs[0]})"`:'';
+const card=l=>`<a class="card lc" href="#listing-${l.id}"><div class="ph" ${img(l)}>${l.imgs&&l.imgs[0]?'':ICON[l.cat]}</div><div class="pad"><div class="row"><span class="price">${pkr(l.price)}<span class="mut">/mo</span></span><span class="chip">${l.cat}</span></div><b>${esc(l.title)}</b><div class="mut">📍 ${esc(l.area)}, Karachi · ${l.sqft} sq ft</div></div></a>`;
+function nav(){const u=user();$('#nav').innerHTML=`<a href="#browse">Browse</a><a href="#list">List your space</a>`+(u?`<a href="#${u.role==='admin'?'admin':'dashboard'}">${u.role==='admin'?'Admin':'Dashboard'}</a><a href="#" data-a="out">Log out</a>`:`<a href="#login">Log in</a><a class="btn s" href="#register">Sign up</a>`)}
+function seo(t,d){document.title=t+' | StoreSpace';const m=document.querySelector('meta[name=description]');if(d)m.content=d}
+const V={};
+V.home=()=>{seo('Storage marketplace in Karachi','Find affordable storage in Karachi or earn from your unused garage, room or warehouse. Prices in PKR.');const p=pub().slice(0,6);
+return `<div class="hero"><div class="w"><div class="tag">STORAGE MARKETPLACE · KARACHI</div><h1>Your space. Their storage. Your income.</h1><p>Rent affordable storage for household belongings or business stock — or earn monthly income from a garage, spare room or warehouse you aren’t using.</p>
+<div class="search"><input id="hq" placeholder="Search e.g. garage, warehouse…"><select id="ha"><option value="">All Karachi areas</option>${opts(AREAS)}</select><select id="hc"><option value="">All types</option>${opts(CATS)}</select><button class="btn" data-a="hs">Search</button></div>
+<div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="#browse">Find storage</a><a class="btn o" href="#list">List your space</a></div></div></div>
+<section><div class="w"><h2>How StoreSpace works</h2><div class="grid steps"><div class="card pad"><h3>Search</h3><p class="mut">Filter by area, type, size and monthly price in PKR.</p></div><div class="card pad"><h3>Enquire</h3><p class="mut">Send an enquiry to the owner. Your number is shared only with that owner.</p></div><div class="card pad"><h3>Agree directly</h3><p class="mut">Visit, agree terms and arrange payment directly with the owner. No online payments in this version.</p></div></div></div></section>
+<section style="padding-top:0"><div class="w"><div class="row"><h2>Latest spaces</h2><a href="#browse">View all →</a></div>${p.length?`<div class="grid">${p.map(card).join('')}</div>`:`<div class="empty"><h3>No spaces listed yet</h3><p>StoreSpace is launching in Karachi. Own a garage, room or warehouse? Be one of the first to list it — every listing is reviewed before it goes live.</p><a class="btn" href="#list">List your space</a></div>`}</div></section>
+<section style="background:var(--card)"><div class="w two" style="align-items:center"><div><h2>Have unused space? Turn it into income.</h2><p class="mut">List it free, set your own monthly price and choose who you deal with. Your exact address and phone number stay private until you decide to share them.</p><a class="btn n" href="#list">Start listing</a></div><div class="note"><b>Safety first.</b> Exact addresses are never shown publicly. Every new listing is checked by the StoreSpace team before it appears.</div></div></section>`};
+V.browse=()=>{seo('Browse storage in Karachi','Browse garages, rooms, commercial spaces and warehouses for rent in Karachi.');
+return `<section><div class="w"><h1>Browse storage</h1><div class="filters card pad"><div style="grid-column:1/-1"><input id="fq" placeholder="Search keywords" value="${esc(F.q)}"></div>
+<select id="fa"><option value="">Any area</option>${opts(AREAS,F.area)}</select><select id="fc"><option value="">Any type</option>${opts(CATS,F.cat)}</select>
+<select id="fs"><option value="">Any size</option>${Object.entries(SIZES).map(([k,v])=>`<option value="${k}" ${F.size===k?'selected':''}>${v[0]}</option>`).join('')}</select>
+<input id="fm" type="number" min="0" placeholder="Max PKR / month" value="${esc(F.max)}"><select id="fo"><option value="new">Newest</option><option value="lo" ${F.sort==='lo'?'selected':''}>Price: low → high</option><option value="hi" ${F.sort==='hi'?'selected':''}>Price: high → low</option></select></div>
+<p class="mut" id="cnt"></p><div class="grid" id="res"></div></div></section>`};
+function results(){let r=pub().filter(l=>(!F.q||(l.title+l.desc+l.area+l.cat).toLowerCase().includes(F.q.toLowerCase()))&&(!F.area||l.area===F.area)&&(!F.cat||l.cat===F.cat)&&(!F.size||(l.sqft>=SIZES[F.size][1]&&l.sqft<=SIZES[F.size][2]))&&(!F.max||l.price<=+F.max));
+r.sort((a,b)=>F.sort==='lo'?a.price-b.price:F.sort==='hi'?b.price-a.price:b.created-a.created);
+$('#cnt').textContent=r.length+' space'+(r.length===1?'':'s')+' found';$('#res').innerHTML=r.length?r.map(card).join(''):`<div class="empty" style="grid-column:1/-1">No spaces match yet. Try clearing a filter — or <a href="#list">list your own space</a>.</div>`}
+V.listing=id=>{const l=db.listings.find(x=>x.id===id),u=user();
+if(!l||(l.status!=='approved'&&!(u&&(u.role==='admin'||u.id===l.owner))))return `<section><div class="w empty"><h2>Listing not found</h2><a class="btn" href="#browse">Browse spaces</a></div></section>`;
+seo(l.title,l.desc.slice(0,150));
+const mine=u&&u.id===l.owner;
+return `<section><div class="w"><a href="#browse" class="mut">← Back to browse</a><div class="two" style="margin-top:12px"><div>
+${l.status!=='approved'?`<div class="note" style="margin-bottom:12px">Preview only — this listing is <b>${l.status}</b> and not public.${l.note?' Admin note: '+esc(l.note):''}</div>`:''}
+<div class="gal"><div class="ph" id="main" ${img(l)} style="border-radius:14px">${l.imgs[0]?'':ICON[l.cat]}</div>${l.imgs.length>1?`<div class="th">${l.imgs.map(s=>`<img src="${s}" alt="Storage photo" data-a="pic">`).join('')}</div>`:''}</div>
+<h1 style="margin-top:18px">${esc(l.title)}</h1><div class="mut">📍 ${esc(l.area)}, Karachi (exact address shared by owner after enquiry) · ${l.sqft} sq ft</div><p>${esc(l.desc).replace(/\n/g,'<br>')}</p>
+<h3>Features</h3>${l.feats.length?l.feats.map(f=>`<span class="chip">${f}</span>`).join(''):'<span class="mut">None listed</span>'}</div>
+<aside><div class="card pad" style="position:sticky;top:80px"><span class="price">${pkr(l.price)}</span><span class="mut"> / month</span><div style="margin:6px 0 12px"><span class="chip">${l.cat}</span></div>
+${mine?'<p class="mut">This is your listing.</p>':!u?`<p class="mut">Log in to send an enquiry to the owner.</p><a class="btn" href="#login">Log in</a> <a class="btn o s" href="#register">Sign up</a>`:u.role==='admin'?'<p class="mut">Admins cannot send enquiries.</p>':`<h3>Send enquiry</h3><div data-lid="${l.id}"><label>Your phone</label><input id="ep" value="${esc(u.phone)}" inputmode="tel"><label>What do you need to store?</label><input id="ei" placeholder="e.g. furniture, 20 boxes"><label>Preferred start date</label><input id="ed" type="date"><label>Message</label><textarea id="em" rows="3" placeholder="Duration, access needs, questions…"></textarea><p class="mut">Your phone number is shared only with this owner.</p><button class="btn" data-a="enq" style="width:100%">Send enquiry</button></div>`}</div></aside></div></div></section>`};
+V.list=()=>{const u=user();seo('List your storage space','List your garage, room or warehouse for rent in Karachi.');
+if(!u)return gate('Log in or create a provider account to list a space.');if(u.role!=='provider')return `<section><div class="w empty"><h2>Provider account needed</h2><p>Your account is a ${u.role} account. Log out and register as a space owner to list.</p></div></section>`;
+return `<section><div class="w" style="max-width:720px"><h1>List your space</h1><div class="note">New listings are reviewed by StoreSpace before they go live. Your exact address and phone are never shown publicly.</div><div class="card pad" style="margin-top:16px" id="lf">
+<label>Title</label><input id="lt" maxlength="70" placeholder="e.g. Secure ground-floor garage in DHA Phase 6">
+<div class="two" style="gap:0 14px;grid-template-columns:1fr 1fr"><div><label>Category</label><select id="lc">${opts(CATS)}</select></div><div><label>Area</label><select id="la">${opts(AREAS)}</select></div>
+<div><label>Size (sq ft)</label><input id="ls" type="number" min="10"></div><div><label>Monthly price (PKR)</label><input id="lp" type="number" min="500" step="100"></div></div>
+<label>Exact address (private – shown only to admin and to customers you accept)</label><input id="lad">
+<label>Description</label><textarea id="ld" rows="4" placeholder="Condition, access hours, what can/can't be stored, minimum rental period…"></textarea>
+<label>Features</label><div class="chk">${FEATS.map(f=>`<label><input type="checkbox" value="${f}">${f}</label>`).join('')}</div>
+<label>Photos (up to 4)</label><input id="li" type="file" accept="image/*" multiple>
+<p><button class="btn" data-a="sub">Submit for approval</button></p></div></div></section>`};
+const gate=m=>`<section><div class="w empty"><h2>Please log in</h2><p>${m}</p><a class="btn" href="#login">Log in</a> <a class="btn o" href="#register">Create account</a></div></section>`;
+V.login=()=>{seo('Log in');return `<section><div class="w" style="max-width:440px"><h1>Log in</h1><div class="card pad"><label>Email</label><input id="e" type="email"><label>Password</label><input id="p" type="password"><p><button class="btn" data-a="login" style="width:100%">Log in</button></p><p class="mut">New here? <a href="#register">Create an account</a></p></div></div></section>`};
+V.register=()=>{seo('Create account');return `<section><div class="w" style="max-width:440px"><h1>Create account</h1><div class="card pad"><label>I want to</label><select id="r"><option value="customer">Find storage (customer)</option><option value="provider">List my space (provider)</option></select><label>Full name</label><input id="n"><label>Email</label><input id="e" type="email"><label>Pakistan mobile</label><input id="ph" inputmode="tel" placeholder="03XX XXXXXXX or +92 3XX XXXXXXX"><label>Password (min 8)</label><input id="p" type="password"><p><button class="btn" data-a="reg" style="width:100%">Create account</button></p></div></div></section>`};
+const stat=s=>`<span class="st ${s}">${s}</span>`;
+V.dashboard=()=>{const u=user();if(!u)return gate('Log in to see your dashboard.');if(u.role==='admin'){location.hash='admin';return ''}seo('Dashboard');
+if(u.role==='customer'){const e=db.enq.filter(x=>x.cust===u.id);return `<section><div class="w"><h1>My enquiries</h1>${e.length?e.map(x=>{const l=db.listings.find(y=>y.id===x.lid),o=l&&db.users.find(y=>y.id===l.owner);return `<div class="card pad" style="margin-bottom:12px"><div class="row"><b>${l?esc(l.title):'Removed listing'}</b>${stat(x.status)}</div><div class="mut">${esc(x.msg)}</div>${x.status==='accepted'&&o?`<div class="note" style="margin-top:8px">Owner accepted. Contact: <b>${esc(o.name)}</b> · ${fmtP(o.phone)}${l.addr?'<br>Address: '+esc(l.addr):''}</div>`:''}</div>`}).join(''):`<div class="empty">No enquiries yet. <a href="#browse">Browse storage</a></div>`}</div></section>`}
+const ls=db.listings.filter(l=>l.owner===u.id),ids=ls.map(l=>l.id),e=db.enq.filter(x=>ids.includes(x.lid));
+return `<section><div class="w"><div class="row"><h1>Provider dashboard</h1><a class="btn" href="#list">+ New listing</a></div><h2>My listings</h2>${ls.length?ls.map(l=>`<div class="card pad" style="margin-bottom:10px"><div class="row"><div><b>${esc(l.title)}</b> ${stat(l.status)}<div class="mut">${l.area} · ${pkr(l.price)}/mo${l.note?' · Admin note: '+esc(l.note):''}</div></div><div><a class="btn o s" href="#listing-${l.id}">View</a> <button class="btn d s" data-a="del" data-id="${l.id}">Delete</button></div></div></div>`).join(''):`<div class="empty">You haven’t listed anything yet.</div>`}
+<h2 style="margin-top:28px">Enquiries (${e.length})</h2>${e.length?e.map(x=>{const l=db.listings.find(y=>y.id===x.lid);return `<div class="card pad" style="margin-bottom:10px"><div class="row"><b>${esc(l.title)}</b>${stat(x.status)}</div><p style="margin:6px 0"><b>${esc(x.name)}</b> · ${fmtP(x.phone)}<br>Storing: ${esc(x.items)||'—'} · Start: ${esc(x.date)||'flexible'}<br>${esc(x.msg)}</p><button class="btn s" data-a="acc" data-id="${x.id}">Accept & share my contact</button> <button class="btn o s" data-a="cls" data-id="${x.id}">Close</button></div>`}).join(''):`<div class="empty">No enquiries yet.</div>`}</div></section>`};
+let AT='pending';
+V.admin=()=>{const u=user();if(!u||u.role!=='admin')return gate('Admin access only.');seo('Admin');const c=s=>db.listings.filter(l=>l.status===s).length;
+const ls=db.listings.filter(l=>l.status===AT);
+return `<section><div class="w"><h1>Admin dashboard</h1><p class="mut">${db.users.length-1} users · ${db.listings.length} listings · ${db.enq.length} enquiries</p><div class="tabs">${['pending','approved','rejected'].map(s=>`<button class="${AT===s?'on':''}" data-a="tab" data-id="${s}">${s} (${c(s)})</button>`).join('')}</div>
+${ls.length?ls.map(l=>{const o=db.users.find(x=>x.id===l.owner)||{};return `<div class="card pad" style="margin-bottom:12px"><div class="row"><b>${esc(l.title)}</b>${stat(l.status)}</div><div class="mut">${l.cat} · ${l.area} · ${l.sqft} sq ft · ${pkr(l.price)}/mo</div><p>${esc(l.desc)}</p><div class="mut">Owner: ${esc(o.name)} · ${o.phone?fmtP(o.phone):''} · ${esc(o.email)}<br>Private address: ${esc(l.addr)}</div>${l.imgs.length?`<div class="th">${l.imgs.map(s=>`<img src="${s}" alt="">`).join('')}</div>`:''}
+<div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap"><input style="max-width:240px" placeholder="Note to owner (optional)" id="n-${l.id}" value="${esc(l.note||'')}">${l.status!=='approved'?`<button class="btn s" data-a="ap" data-id="${l.id}">Approve</button>`:''}${l.status!=='rejected'?`<button class="btn o s" data-a="rj" data-id="${l.id}">Reject</button>`:''}<a class="btn o s" href="#listing-${l.id}">Preview</a><button class="btn d s" data-a="del" data-id="${l.id}">Remove</button></div></div>`}).join(''):`<div class="empty">No ${AT} listings.</div>`}</div></section>`};
+function render(){nav();const h=location.hash.slice(1)||'home',i=h.indexOf('-'),p=i<0?h:h.slice(0,i),a=i<0?'':h.slice(i+1);
+app.innerHTML=(V[p]||V.home)(a);window.scrollTo(0,0);if(p==='browse')results()}
+addEventListener('hashchange',render);
+document.addEventListener('input',e=>{const m={fq:'q',fa:'area',fc:'cat',fs:'size',fm:'max',fo:'sort'}[e.target.id];if(m){F[m]=e.target.value;results()}});
+document.addEventListener('click',async e=>{const t=e.target.closest('[data-a]');if(!t)return;const a=t.dataset.a,id=t.dataset.id,u=user();if(a!=='out'&&a!=='pic')e.preventDefault();
+if(a==='pic'){const m=$('#main');m.style.backgroundImage=`url(${t.src})`;m.textContent='';return}
+if(a==='out'){e.preventDefault();db.me=null;save();location.hash='home';render();return}
+if(a==='hs'){F={q:$('#hq').value,area:$('#ha').value,cat:$('#hc').value,size:'',max:'',sort:'new'};location.hash='browse';return}
+if(a==='tab'){AT=id;render();return}
+if(a==='reg'){const n=$('#n').value.trim(),em=$('#e').value.trim().toLowerCase(),ph=phone($('#ph').value),p=$('#p').value;
+if(!n||!/^\S+@\S+\.\S+$/.test(em))return toast('Enter your name and a valid email');if(!ph)return toast('Enter a valid Pakistan mobile number (03XX XXXXXXX)');if(p.length<8)return toast('Password must be at least 8 characters');
+if(db.users.some(x=>x.email===em))return toast('That email is already registered');
+const x={id:uid(),name:n,email:em,phone:ph,role:$('#r').value,pw:await sha(p)};db.users.push(x);db.me=x.id;save();toast('Welcome to StoreSpace!');location.hash=x.role==='provider'?'list':'browse';render();return}
+if(a==='login'){const x=db.users.find(y=>y.email===$('#e').value.trim().toLowerCase());if(!x||x.pw!==await sha($('#p').value))return toast('Incorrect email or password');db.me=x.id;save();location.hash=x.role==='admin'?'admin':'dashboard';render();return}
+if(a==='sub'){const g=i=>$(i).value.trim(),v={title:g('#lt'),cat:g('#lc'),area:g('#la'),sqft:+g('#ls'),price:+g('#lp'),addr:g('#lad'),desc:g('#ld')};
+if(!v.title||!v.sqft||!v.price||!v.addr||v.desc.length<20)return toast('Please complete all fields (description 20+ characters)');
+t.disabled=true;const fs=[...$('#li').files].slice(0,4),imgs=[];for(const f of fs)imgs.push(await rd(f));
+db.listings.push({...v,id:uid(),owner:u.id,feats:[...document.querySelectorAll('.chk input:checked')].map(x=>x.value),imgs,status:'pending',created:Date.now()});save();toast('Submitted! We’ll review it shortly.');location.hash='dashboard';return}
+if(a==='enq'){const b=t.closest('[data-lid]'),ph=phone($('#ep').value);if(!ph)return toast('Enter a valid Pakistan mobile number');if($('#em').value.trim().length<5)return toast('Please add a short message');
+db.enq.push({id:uid(),lid:b.dataset.lid,cust:u.id,name:u.name,phone:ph,items:$('#ei').value.trim(),date:$('#ed').value,msg:$('#em').value.trim(),status:'new',created:Date.now()});save();toast('Enquiry sent to the owner');location.hash='dashboard';return}
+if(a==='acc'||a==='cls'){db.enq.find(x=>x.id===id).status=a==='acc'?'accepted':'closed';save();render();return}
+if(a==='ap'||a==='rj'){const l=db.listings.find(x=>x.id===id);l.status=a==='ap'?'approved':'rejected';l.note=$('#n-'+id).value.trim();save();toast('Listing '+l.status);render();return}
+if(a==='del'){db.listings=db.listings.filter(x=>x.id!==id);db.enq=db.enq.filter(x=>x.lid!==id);save();render();return}});
+(async()=>{if(!db.users.some(u=>u.role==='admin')){db.users.push({id:'admin',name:'StoreSpace Admin',email:'admin@storespace.pk',phone:'+923000000000',role:'admin',pw:await sha('admin12345')});save()}render()})();
+</script></body></html>
